@@ -86,7 +86,6 @@ Images were sourced from the Kaggle **Garbage Classification** dataset and organ
 
 ---
 
-## Model Link & Author
+## Author
 
-- **Teachable Machine Model Link:** *\<paste your exported model URL here\>*
-- **Author:** *\<Your Name / Matric Number\>*
+- **Author:** *\ASLAM ROFI\>*
