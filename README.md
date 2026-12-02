@@ -43,7 +43,7 @@ Images were sourced from the Kaggle **Garbage Classification** dataset and organ
 
 | Criteria | Model 1 (Basic) | Model 2 (Advanced) |
 | :--- | :---: | :---: |
-| **Total training images** | *\<insert count\>* | *\<insert count\>* |
+| **Total training images** | *120* | *3749* |
 | **Total test images** | 20 | 20 |
 | **Correct predictions** | 14 | 20 |
 | **Incorrect predictions** | 6 | 0 |
