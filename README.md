@@ -88,4 +88,4 @@ Images were sourced from the Kaggle **Garbage Classification** dataset and organ
 
 ## Author
 
-- **Author:** *\ASLAM ROFI\>*
+- **Author:** *ASLAM ROFI*
